@@ -13,3 +13,7 @@
 
 - `<stage>` string
   > Specifies a stage's region to clear ink from
+
+## Trivia
+
+- The `/clearink` command is based off the Ink Disruptor item
