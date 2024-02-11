@@ -1,0 +1,1 @@
+`/scanturf` is a command that scans a region and displays the winner of a turf war in
