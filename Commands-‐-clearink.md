@@ -16,4 +16,4 @@
 
 ## Trivia
 
-- The `/clearink` command is based off the Ink Disruptor item
+- The `/clearink` does the same as the Ink Disruptor item
