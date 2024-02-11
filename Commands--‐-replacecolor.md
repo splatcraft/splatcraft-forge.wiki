@@ -10,7 +10,7 @@ Note: Inked blocks are not a ink colored blocks
     > Replaces the color of ink colored blocks within the specified region to the color specified in `<color>`
 
     - ` ... keep <affectedColor>`
-      > Replaces the color of ink colored blocks within the specified region to the color specified in `<color>, except for ink colored blocks whose ink color is `<affectedColor>`
+      > Replaces the color of ink colored blocks within the specified region to the color specified in `<color>`, except for ink colored blocks whose ink color is `<affectedColor>`
 
     - ` ... only <affectedColor>`
       > Replaces the color of ink colored blocks which ink color matches `<affectedColor>` with the color specfied in `<color>`
