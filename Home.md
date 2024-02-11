@@ -4,10 +4,6 @@
 
 <strong>Splatcraft</strong> is a Minecraft mod based on Nintendo’s popular game <a href="https://wikipedia.org/wiki/Splatoon">Splatoon</a>. This mod aims to add items and mechanics based on the game in a cohesive way, such as weapons, squid transformation, Turf War, and other features.
 
-
-<h4>Looking to host a server to play on? Splatcraft is partnered with <strong>BisectHosting</strong>, use promo code <strong>SPLATCRAFT</strong> to get 25% off your first month!</h4>
-<a href="https://bisecthosting.com/splatcraft" target="_blank"><img src="https://www.bisecthosting.com/partners/custom-banners/2a7f8658-993a-4ea1-93db-a4222a48213f.webp" alt="BisectHosting banner"></a>
-
 <strong>MrCrayfish's Obfuscate mod is required to run Splatcraft versions 3.0.0 through 3.1.3, a download for it can be found <a href="https://mrcrayfish.com/download?id=04127bff66e00a95d773fb91bb128298f73672a0"><u>here</u></a>.</strong>
 
 <h2>Features</h2>
