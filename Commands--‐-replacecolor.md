@@ -25,3 +25,7 @@ Note: Inked blocks are not a ink colored blocks
       > Only replaces ink colored blocks which tagged team matches `<affectedTeam>`
 
 Note: In situations when you can use `<affectedTeam>` you can also use `<affectedColor>`
+
+## Trivia
+
+The `/replacecolor` command default behaviour is based off the Color Transmuter item
