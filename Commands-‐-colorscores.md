@@ -8,4 +8,4 @@
 
 - `/colorscores list`
 
-owner forgor how it works
+should be noted that nobody knows how it works
