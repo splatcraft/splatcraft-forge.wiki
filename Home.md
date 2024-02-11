@@ -31,3 +31,5 @@
 <p>Since updating to a newer version of Minecraft means that the current one will become deprecated, as well as taking some time to develop, we tend to wait for a few updates until the community feels comfortable with moving into the next version of the game</p>
 <h3>Where can I ask questions?</h3>
 <p>Join our community <a href="https://discord.splatcraft.net"><em>Discord</em></a>! You can ask in <code class="language-plaintext highlighter-rouge">#questions</code>, and keep up to date with the latest news and features.</p>
+
+Disclaimer: I copied some of the words from inkipedia, please suggest actual disclamers to @Chichi16 on Discord or @Chichi on Github
