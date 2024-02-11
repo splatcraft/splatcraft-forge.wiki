@@ -1,4 +1,4 @@
-`/stage` is a command that manages stages
+`/stage` is a command that manages [stages](https://github.com/splatcraft/splatcraft-forge/wiki/Stages)
 
 ## Syntax
 
