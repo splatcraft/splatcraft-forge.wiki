@@ -24,4 +24,4 @@ Note: Inked blocks are not a ink colored blocks
     - ` ... only <affectedTeam>`
       > Replaces the color of ink colored blocks which tagged team matches `<affectedTeam>` with the color specfied in `<color>`
 
-Note: In situations when you can use <affectedTeam> you can also use <affectedColor>
+Note: In situations when you can use `<affectedTeam>` you can also use `<affectedColor>`
