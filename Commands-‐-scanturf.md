@@ -13,4 +13,4 @@
 
 ## Trivia
 
-- The turf Scanner uses the "topDown" method of scanning blocks and displays the results to every player
+- The Turf Scanner item uses the "topDown" method of scanning blocks and displays the results to every player
