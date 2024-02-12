@@ -29,7 +29,7 @@ With `/replacecolor` one may change the color of all tagged blocks in a stage at
 
 With `/inkcolor` one may change the ink color of a player to match a stages team's ink color
 
-## Other Command intergrations
+## Other Command integrations
 
 With `/clearink` one may clear all ink inside a stage
 
