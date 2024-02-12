@@ -13,4 +13,4 @@
 
 ## Trivia
 
-- The Turf Scanner item uses the Top-Down mode of scanning blocks and displays the results to every player, but you can shift and right click to use Multi-Layered mode
+- The Turf Scanner item uses the Top-Down mode of scanning blocks and displays the results to every player, but you can shift and right click on the ground to use Multi-Layered mode
