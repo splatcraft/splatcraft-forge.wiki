@@ -16,7 +16,7 @@ Note: Inked blocks are not a ink colored blocks
       > Only replaces ink colored blocks which ink color matches `<affectedColor>`
 
   - ` ... <stages> <color> ... `
-    > Replaces the color of ink colored blocks within the stage's region to the color specified in <color>
+    > Replaces the color of ink colored blocks within the stage's region to the color specified in `<color>`
 
     - ` ... keep <affectedTeam>`
       > Excludes ink colored blocks which tagged team matches `<affectedTeam>` from being replaced
