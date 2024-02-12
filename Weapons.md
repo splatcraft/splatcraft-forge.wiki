@@ -1,6 +1,6 @@
-Splatcraft has Weapons
+Splatcraft has Weapons, they can be used to  ink the ground and splat opponents, they can be crafted from the Ammo Knights Workbench
 
-There's a total of 35 Unique Weapons, 27 Weapon Variants, and 4 Ink Tanks added by the mod. the currently available weapon classes are Shooters, Blasters, Rollers, Brushes, Chargers, Dualies, Sloshers, Splatlings, and Sub Weapons.
+As of version 4.0.0 there's a total of 35 Unique Weapons and 27 Weapon Variants, added by the mod. the currently available weapon classes are Shooters, Blasters, Rollers, Brushes, Chargers, Dualies, Sloshers, Splatlings, and Sub Weapons.
 
 ## Weapons
 
