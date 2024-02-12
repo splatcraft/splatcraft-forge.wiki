@@ -8,7 +8,7 @@
   - ` ... topDown`
     > Evaluates blocks from a top down/bird's eye view, ignoring any blocks that are under other blocks for the result
  
-  - ` ... multiLayers`
+  - ` ... multiLayered`
     > Evaluates all blocks that have 2 blocks of air above them for the result
 
 ## Trivia
