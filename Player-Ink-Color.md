@@ -1,4 +1,4 @@
-Splatcraft adds a way for a player's skin to reflect their ink color, which is called **Player Ink Color**.
+Splatcraft adds a way for a player's [skin](https://minecraft.wiki/w/Skin) to reflect their ink color, which is called **Player Ink Color**.
 
 ## Properties
 
