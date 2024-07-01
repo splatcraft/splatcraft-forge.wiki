@@ -37,3 +37,5 @@
 
 
 Disclaimer: I copied some of the words from inkipedia, please suggest actual disclaimers to @Chichi16 on Discord or @Ch1216 on Github
+
+Wiki note: Command pages are formatted like "Commands - commandname", and not "Commands/commandname" like in the minecraft wiki because slashes are replaced with spaces in Github wiki page names
