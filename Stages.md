@@ -1,4 +1,5 @@
-Stages are regions created by the `/stage` command, Inside stages there are special game rules called settings may be set to different values than they are in the world
+Stages are regions created by the `/stage` command, Inside stages there are special game rules called settings that may be set to different values than they are in the world.
+
 This can, for examples make it so inside the area of a stage ink does not decay, but outside the stage it does
 
 ## Settings
@@ -9,14 +10,14 @@ The default settings of a stage are the settings of the gamerule they are based 
 | ------- | ----------- |
 | cornerA | Determines the size of the region of the stage | 
 | cornerB | Determines the size of the region of the stage | 
-| inkableGround | Whether blocks should be inkable with splatcraft weapons | 
+| inkableGround | Whether blocks should be inkable with Splatcraft weapons | 
 | inkDecay | Whether ink should disappear off blocks |
 | inkDestroysFoliage | Whether crops, saplings, and replaceable plants are destroyed when the block below them is inked |
 | inkFriendlyFire | Whether ink damages players of the same color |
 | inkHealing | Whether health regenerates when a player is submerged in ink |
 | inkHealingConsumesHunger | Whether health regeneration when being submerged in ink should consume hunger |
-| keepMatchItems | Whether players keep Splatcraft main weapons, ink tanks and some cosmetics, after dying |
-| rechargeableInkTank | Whether ink should regenerate in Ink Tanks |
+| keepMatchItems | Whether players keep Splatcraft main weapons, ink tanks, and some cosmetics after dying |
+| rechargeableInkTank | Whether ink should regenerate in ink tanks |
 | requireInkTank | Whether ink is required to use Splatcraft Weapons |
 | universalInk | Whether players can swim in enemy ink |
 | waterDamage | Whether players are damaged by water |
@@ -29,7 +30,7 @@ With `/replacecolor` one may change the color of all tagged blocks in a stage at
 
 With `/inkcolor` one may change the ink color of a player to match a stages team's ink color
 
-## Other Command integrations
+## Other command integrations
 
 With `/clearink` one may clear all ink inside a stage
 
