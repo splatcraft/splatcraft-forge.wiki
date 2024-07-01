@@ -2,21 +2,21 @@ Splatcraft adds a way for a player's [skin](https://minecraft.wiki/w/Skin) to re
 
 ## Properties
 
-The Skin Ink Color is a `.png` file named `player_ink_color` that is divided into areas that cover the areas of a minecraft skin, the same way a regular minecraft skin works
+The Skin Ink Color is a `.png` file named `player_ink_color` that marks pixel to be overlayed in a player's skin with their current ink color, the same way a regular minecraft skin works.
 
-Pixels in the Skin Ink Color will replace pixels on the player's minecraft skin with ones that change with the player's ink color
+Pixels in the Skin Ink Color will replace pixels on the player's Minecraft skin with ones that change with the player's ink color.
 
-Pixels that are transparent will take into account the pixel they are replacing for the displayed color, for example, if a player's Minecraft skin has a red shirt, and their Skin Ink Color layer covers their shirt, and if in-game their ink color is blue, the in-game shirt will be purple
+Pixels that are transparent will mix with the pixel they are replacing for the displayed color, for example, if a player's Minecraft skin has a red shirt, and their Skin Ink Color layer covers their shirt, and if in-game their ink color is blue, the colors will mix and in-game the shirt will be purple.
 
-Pixels in the Skin Ink Color will appear even if they are not replacing a pixel in the player's minecraft skin, in this case transparent pixels in teh 2nd layer will work as expected
+Pixels in the Skin Ink Color will appear even if they are not replacing a pixel in the player's minecraft skin, in this case transparent pixels in the 2nd layer will be transparent.
 
-Skin Ink Color refreshes when you join a world, so if you want to quickly see how different Skin Ink Colors look like, you do not need to restart the game
+Skin Ink Color refreshes when you join a world, so if you want to quickly see how different Skin Ink Colors look like, you do not need to restart the game.
 
-The Skin Ink Color is meant to be used with a grayscale, but pixels of any color will change along with the player's ink color
+The Skin Ink Color is meant to be used with a grayscale, but pixels of any color will change along with the player's ink color.
 
 ## Changing/Installing Skin Ink Color
 
-Once you have a Skin Ink Color file, make sure its named "`player_ink_color`" and that it is a `.png `file, then go to your config folder, and if there isnt one already create a folder named "`splatcraft`" and put your "`player_ink_color`" file inside the `splatcraft` folder
+Once you have a Skin Ink Color file, make sure its named "`player_ink_color`" and that it is a `.png` file, then go to your config folder, and if there isnt one already create a folder named "`splatcraft`" and put your "`player_ink_color`" file inside the `splatcraft` folder
 
 ## Making a Skin Ink Color
 
