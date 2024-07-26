@@ -12,7 +12,7 @@ Pixels in the Skin Ink Color will appear even if they are not replacing a pixel 
 
 Skin Ink Color refreshes when you join a world, so if you want to quickly see how different Skin Ink Colors layers look like, you do not need to restart the game.
 
-Although Skin Ink Color is meant to be used with a grayscale, pixels of any color will change and mix along with the player's ink color BUT NOT the player's regular skin pixel color.
+Although Skin Ink Color is meant to be used with a grayscale, pixels of any color will change and mix along with the player's ink color.
 
 ## Changing/Installing Skin Ink Color
 
