@@ -15,16 +15,14 @@ Note: Inked blocks are not a ink colored blocks
     - ` ... only <affectedColor>`
       > Only replaces ink colored blocks which ink color matches `<affectedColor>`
 
-  - ` ... <stages> <color> ... `
+  - ` ... <stage> <color> ... `
     > Replaces the color of ink colored blocks within the stage's region to the color specified in `<color>`
 
-    - ` ... keep <affectedTeam>`
-      > Excludes ink colored blocks which tagged team matches `<affectedTeam>` from being replaced
+    - ` ... keep <affectedTeam|affectedColor>`
+      > Excludes ink colored blocks which tagged team or color matches `<affectedTeam|affectedColor>` from being replaced
 
-    - ` ... only <affectedTeam>`
-      > Only replaces ink colored blocks which tagged team matches `<affectedTeam>`
-
-Note: In situations when you can use `<affectedTeam>` you can also use `<affectedColor>`
+    - ` ... only <affectedTeam|affectedColor>`
+      > Only replaces ink colored blocks which tagged team or color matches `<affectedTeam|affectedColor>`
 
 ## Trivia
 
